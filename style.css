@@ -34,7 +34,7 @@ a:hover{text-decoration-thickness:2px}
 h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0 0 16px;font-weight:800}
 h1{font-size:clamp(34px,5.4vw,58px)}
 h2{font-size:clamp(26px,3.4vw,38px)}
-h3{font-size:20px;letter-spacing:-.01em;line-height:1.25;margin-bottom:12px}
+h3,h2.h3{font-size:20px;letter-spacing:-.01em;line-height:1.25;margin-bottom:12px}
 p{margin:0 0 16px}
 .wrap{max-width:1180px;margin:0 auto}
 .band{padding-block:clamp(48px,6vw,80px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
@@ -66,7 +66,7 @@ p{margin:0 0 16px}
 
 /* the ask box (petition state) */
 .ask{background:var(--yellow);color:var(--onyellow);border-radius:12px;padding:24px;margin-top:32px;max-width:36em}
-.ask h3{margin-bottom:8px}
+.ask h3,.ask h2.h3{margin-bottom:8px}
 .ask p{margin-bottom:12px}
 .ask .when{font-weight:800;font-size:19px;line-height:1.4;margin-bottom:20px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
@@ -118,7 +118,7 @@ p{margin:0 0 16px}
 .route li.done::before{background:var(--green);border-color:var(--green)}
 .route .tag{display:inline-block;font-size:13px;font-weight:700;line-height:20px;padding:2px 8px;border-radius:4px;background:var(--field2);margin-bottom:8px}
 .route li.now .tag{background:var(--yellow);color:var(--onyellow)}
-.route h3{margin-bottom:8px}
+.route h3,.route h2.h3{margin-bottom:8px}
 .route p{font-size:15px;margin:0}
 
 /* timeline (history) */
@@ -158,7 +158,7 @@ th{font-size:14px;color:var(--muted);font-weight:700}
 .foot .wrap{display:grid;gap:24px}
 @media(min-width:760px){.foot .wrap{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr)}}
 .foot a{color:#fff}
-.foot h3{color:#fff;font-size:16px}
+.foot h3,.foot h2.h3{color:#fff;font-size:16px}
 .foot ul{list-style:none;padding:0;margin:0}
 .foot li{margin-bottom:8px}
 
@@ -211,3 +211,8 @@ mark.hl{color:inherit;background:linear-gradient(transparent 40%,var(--hl) 40%);
 @media(max-width:899px){.share-hero h1{margin-top:0}}
 
 @media print{.share-side,.share-hero~section,.share-btn{display:none!important}.share-hero{background:#fff!important}.qr-card{box-shadow:none;width:14cm;margin:0 auto}.share-qr::before{content:"Container Kleiner Tiergarten: Hilfe ja. Drogenhandel am Schulweg nein.";display:block;font:800 24pt/1.2 system-ui,sans-serif;text-align:center;margin-bottom:1cm}}
+
+/* accessibility */
+.skip{position:absolute;left:16px;top:-100px;z-index:10;background:var(--yellow);color:var(--onyellow);font-weight:800;padding:12px 16px;border-radius:8px;text-decoration:none}
+.skip:focus{top:calc(12px + env(safe-area-inset-top,0px))}
+abbr[title]{text-decoration:none;cursor:help}
