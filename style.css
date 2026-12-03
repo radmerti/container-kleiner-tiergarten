@@ -17,6 +17,9 @@
 --yellow:#ffd200;
 --onyellow:#13201a;
 --ph:light-dark(#fff2a8,#4a3f00);
+--hl:light-dark(#ffe777,rgba(255,210,0,.38));
+--factbg:light-dark(#13201a,#ffd200);
+--factfg:light-dark(#ffd200,#13201a);
 --road:light-dark(#f3f1ea,#26302a);
 --card:light-dark(#f6faf6,#132119)}
 :root[data-theme=light]{color-scheme:light}
@@ -157,3 +160,10 @@ th{font-size:14px;color:var(--muted);font-weight:700}
 
 @media print{.top,.foot,.btns{display:none}body{font-size:12pt}}
 .foot .ph,.deep .ph{color:#13201a;background:#fff2a8}
+
+/* Highlights: .hl marks the key statement (highlighter stroke), .fact marks numbers and dates.
+   At most one .hl per paragraph. On dark backgrounds the fact chip flips to yellow. */
+mark.hl{color:inherit;background:linear-gradient(transparent 40%,var(--hl) 40%);padding:0 3px;border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.fact{background:var(--factbg);color:var(--factfg);font-weight:700;border-radius:4px;padding:1px 6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.deep .fact{--factbg:var(--yellow);--factfg:var(--onyellow)}
+.deep mark.hl{--hl:rgba(255,210,0,.45)}
