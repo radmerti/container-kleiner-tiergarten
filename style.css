@@ -216,3 +216,5 @@ mark.hl{color:inherit;background:linear-gradient(transparent 40%,var(--hl) 40%);
 .skip{position:absolute;left:16px;top:-100px;z-index:10;background:var(--yellow);color:var(--onyellow);font-weight:800;padding:12px 16px;border-radius:8px;text-decoration:none}
 .skip:focus{top:calc(12px + env(safe-area-inset-top,0px))}
 abbr[title]{text-decoration:none;cursor:help}
+.cta-row{display:flex;align-items:center;justify-content:space-between;gap:12px 16px;flex-wrap:wrap;margin-top:16px}
+@media(max-width:760px){.nav{gap:0 16px;font-size:15px}}
