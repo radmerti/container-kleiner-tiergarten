@@ -233,3 +233,5 @@ abbr[title]{text-decoration:none;cursor:help}
 @media(max-width:599px){.hero-band{padding-top:28px}.nav{gap:0 16px;font-size:15px}.hero-cta{gap:10px}.hero-cta .btn{padding:0 16px}.hero .lead{font-size:17px}}
 .hero-cta .btn.alt{color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}.hero-cta .btn.alt:hover{background:color-mix(in srgb,var(--ink) 10%,transparent)}
 .hero-cta .btn:not(.alt){background:var(--yellow);color:var(--onyellow);box-shadow:inset 0 0 0 2px var(--onyellow)}.hero-cta .btn:not(.alt):hover{background:#ffe14d}
+@media(max-width:380px){.hero h1{font-size:30px}.hero .lead{font-size:16px}}
+.route h2 a{color:inherit;text-decoration-color:var(--green);text-decoration-thickness:2px}h2[id]{scroll-margin-top:16px}html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
